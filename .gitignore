@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+
+# Local database and uploaded images
+backend/fruitguard.db
+backend/uploads/*
+
+# Model hosted separately
+backend/models/fruit_classifier.keras
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Editor settings
+.vscode/

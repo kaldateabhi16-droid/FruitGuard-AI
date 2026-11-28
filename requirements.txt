@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic[email]
+SQLAlchemy
+PyJWT
+bcrypt
+tensorflow
+numpy
+opencv-python-headless
+Pillow
+reportlab
